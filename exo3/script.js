@@ -1,6 +1,6 @@
-"use strict"; // [Cours slide __] Mode strict
+"use strict"; // [Cours ch3, slide 30] Mode strict
 
-// [Cours slide __] Tableau d'objets littéraux { clé: valeur }
+// [Cours ch3, slide 34] Tableau d'objets littéraux { clé: valeur }
 // La dernière valeur des données de l'énoncé n'est pas utilisée pour la délibération.
 const Students = [
     { id: 1000, nom: "JOHN", prenom: "DOE", note: 14, extra: 5 },
@@ -12,9 +12,9 @@ const Students = [
  * Parcourt les étudiants et affiche le résultat de chacun, un par un.
  */
 function A() {
-    // [Cours slide __] Boucle for..of : parcours des éléments d'un tableau
+    // [Cours ch3, slide 37] Boucle for..of : parcours des éléments d'un tableau
     for (const student of Students) {
-        // [Cours slide __] Opérateur ternaire : condition ? valeur si vrai : valeur si faux
+        // [Cours ch3, slide 36] Opérateur ternaire : condition ? valeur si vrai : valeur si faux
         const resultat = B(student.note) ? "ADMIS" : "AJOURNÉ";
         console.log(`${student.id}: ${resultat}`);
     }
@@ -25,6 +25,6 @@ function A() {
  * @returns {boolean} true si la note est supérieure ou égale à 10
  */
 function B(note) {
-    // [Cours slide __] Opérateur de comparaison >= (retourne un booléen)
+    // [Cours ch3, slide 35] Opérateur de comparaison >= (retourne un booléen)
     return note >= 10;
 }
